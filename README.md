@@ -66,6 +66,8 @@ To reproduce the reported 5-fold cross-validation performance of our proposed ar
 
 Run: ```python main_anatomy_guided.py```
 
+To preserve reproducibility following code refactoring, we provide the original initial model weights (before training) and RNG states in the initialisation/ directory. For each fold, the training script restores the initial weights and the Python, NumPy, PyTorch, CUDA, and DataLoader RNG states used in the reported experiments. This preserves the starting point for random operations despite changes to the order of RNG calls during setup due to code refactoring.
+
 ## Citation
 
 If you find our work useful in your research, please consider citing our paper :)
