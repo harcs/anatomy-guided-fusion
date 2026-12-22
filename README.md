@@ -5,8 +5,8 @@ In this repository, we provide:
 - Implementation of the proposed anatomy-guided architecture and its constituent modules
 - Training and evaluation scripts to reproduce the main experimental results reported in the paper
 
+## Our proposed Anatomy-guided Adaptive Fusion architecture
 ![Anatomy-guided fusion architecture](images/main_diagram.png)
-
 
 ## Dataset Construction
 To reconstruct our dataset, first obtain access to the YFP and MEEI dataset from their respective authors.
