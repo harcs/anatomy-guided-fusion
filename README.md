@@ -9,3 +9,4 @@ In this repository, we provide:
 To reconstruct our dataset, first obtain access to the YFP and MEEI dataset from their respective authors.
 
 ## Anatomy-Guided Adaptive Fusion Implementation
+To reproduce the main result with the Swin-B backbone, run python main_anatomy_guided.py
