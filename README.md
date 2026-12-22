@@ -10,7 +10,7 @@ In this repository, we provide:
 ## Our Contributions
 1. We formulated a symptom-level multi-label prediction task and benchmark
 2. Our approach explicitly encodes bilateral eye/mouth asymmetry, retrieves facial context, and adaptively fuses regional evidence
-3. It improves symptom-level recognition compared to representative baselines
+3. We demonstrated improved symptom-level recognition compared to representative baselines
 
 ## Symptom-Level Facial Palsy Benchmark
 Our benchmark comprises **136 annotated facial palsy images from 58 patients**, alongside 118 healthy subject images from 59 subjects.
@@ -23,7 +23,7 @@ Our benchmark provides annotations for **four clinically relevant facial palsy s
 
 ### Dataset Reconstruction
 
-To reconstruct our benchmark, first obtain access to the YFP and MEEI datasets from their respective authors.
+To reconstruct our benchmark, first obtain access to the YFP, MEEI, and CK+ datasets from their respective authors.
 Scripts for assembling the benchmark images from the original datasets, cropping patient images, and consolidating symptom-level annotations from the two annotation rounds will be made available soon.
 
 ## Anatomy-Guided Adaptive Fusion Architecture
@@ -36,6 +36,17 @@ Our Anatomy-Guided Adaptive Fusion framework incorporates **three key anatomical
 **3. Symptom-Specific Adaptive Fusion:** Learns to adaptively combine eye and mouth representations according to the anatomical evidence relevant to each symptom.
 
 ![Anatomy-guided fusion architecture](images/main_diagram.png)
+
+### Implementation of Architectural Components
+
+The implementations of our proposed anatomy-guided modules are available in the following files:
+
+| Component | Implementation |
+|---|---|
+| Bilateral Asymmetry Modelling | [bilateral_asymmetry_modelling.py](model/standard_model/bilateral_asymmetry_modelling.py) |
+| Local Region-Guided Attention | [local_guided_attn.py](model/standard_model/local_guided_attn.py) |
+| Symptom-Specific Adaptive Fusion | [concept_vector_modelling.py](model/standard_model/concept_vector_modelling.py) |
+| **Complete Anatomy-Guided Adaptive Fusion Architecture** | [palsy_model.py](model/standard_model/palsy_model.py) |
 
 ## Performance of the Proposed Architecture
 
@@ -52,10 +63,11 @@ cross-dataset evaluation results, please refer to our paper.
 ### Training and Evaluation
 To reproduce the reported 5-fold cross-validation performance of our proposed architecture with the Swin-B backbone,
 
-Run ```python main_anatomy_guided.py```
+Run: ```python main_anatomy_guided.py```
 
 ## Citation
-If you find our work useful in your research, please consider citing our paper:)
+
+If you find our work useful in your research, please consider citing our paper :)
 
 ```bibtex
 @inproceedings{anatomyfp2027,
@@ -65,4 +77,3 @@ If you find our work useful in your research, please consider citing our paper:)
   year      = {2027}
 }
 ```
-
