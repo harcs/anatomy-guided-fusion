@@ -3,7 +3,7 @@
 This repository contains the official implementation of our WACV 2027 paper, **"Anatomy-Guided Adaptive Fusion for Symptom-Level Facial Palsy Recognition"**.
 
 In this repository, we provide:
-- Scripts for constructing the symptom-level facial palsy benchmark from the two annotation rounds
+- Scripts for constructing the symptom-level facial palsy benchmark from the two annotation rounds (coming soon)
 - Implementation of the proposed anatomy-guided architecture and its constituent modules
 - Training and evaluation scripts to reproduce the reported 5-fold cross-validation performance of our proposed model
 
@@ -12,11 +12,42 @@ In this repository, we provide:
 2. Our approach explicitly encodes bilateral eye/mouth asymmetry, retrieves facial context, and adaptively fuses regional evidence
 3. It improves symptom-level recognition compared to representative baselines
 
-## Our proposed Anatomy-guided Adaptive Fusion architecture
+## Symptom-Level Facial Palsy Benchmark
+Our benchmark comprises **136 annotated facial palsy images from 58 patients**, alongside 118 healthy subject images from 59 subjects.
+
+Our benchmark provides annotations for **four clinically relevant facial palsy symptoms**:
+1. Bell's phenomenon
+2. Eye droop
+3. Mouth droop
+4. Loss of nasolabial fold
+
+### Dataset Reconstruction
+
+To reconstruct our benchmark, first obtain access to the YFP and MEEI datasets from their respective authors.
+Scripts for assembling the benchmark images from the original datasets, cropping patient images, and consolidating symptom-level annotations from the two annotation rounds will be made available soon.
+
+## Anatomy-Guided Adaptive Fusion Architecture
+Our Anatomy-Guided Adaptive Fusion framework incorporates **three key anatomical inductive biases** for our proposed **symptom-level facial palsy recognition** task:
+
+**1. Bilateral Asymmetry Modelling:** Explicitly models differences between corresponding left and right facial regions to capture asymmetric manifestations of facial palsy.
+
+**2. Context-Aware Anatomical Modelling:** Enriches local eye and mouth representations by selectively retrieving relevant information from the broader facial context.
+
+**3. Symptom-Specific Adaptive Fusion:** Learns to adaptively combine eye and mouth representations according to the anatomical evidence relevant to each symptom.
+
 ![Anatomy-guided fusion architecture](images/main_diagram.png)
 
-## Dataset Construction
-To reconstruct our dataset, first obtain access to the YFP and MEEI dataset from their respective authors.
+## Performance of the Proposed Architecture
+
+Our proposed architecture with a Swin-B backbone achieves the following
+performance under 5-fold cross-validation:
+
+| F1 | Recall | Precision | Trainable Parameters (M) |
+|---:|---:|---:|
+| **75.81** | 88.29 |  88.29 | 11.49 |
+
+For comprehensive baseline comparisons, ablation studies and
+cross-dataset evaluation results, please refer to our paper.
 
 ## Anatomy-Guided Adaptive Fusion Implementation
 To reproduce the main result with the Swin-B backbone, run ```python main_anatomy_guided.py```
