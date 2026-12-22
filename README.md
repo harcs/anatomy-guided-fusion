@@ -3,7 +3,7 @@
 In this repository, we provide:
 - Scripts for constructing the symptom-level facial palsy benchmark from the two annotation rounds
 - Implementation of the proposed anatomy-guided architecture and its constituent modules
-- Training and evaluation scripts to reproduce the main experimental results reported in the paper
+- Training and evaluation scripts to reproduce the reported 5-fold cross-validation performance of our proposed model
 
 ## Our proposed Anatomy-guided Adaptive Fusion architecture
 ![Anatomy-guided fusion architecture](images/main_diagram.png)
