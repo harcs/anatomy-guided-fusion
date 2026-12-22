@@ -1,1 +1,11 @@
 # Anatomy-Guided Adaptive Fusion for Symptom-Level Facial Palsy Recognition
+
+In this repository, we provide:
+- Scripts for constructing the symptom-level facial palsy benchmark from the two annotation rounds
+- Implementation of the proposed anatomy-guided architecture and its constituent modules
+- Training and evaluation scripts to reproduce the main experimental results reported in the paper
+
+## Dataset Construction
+To reconstruct our dataset, first obtain access to the YFP and MEEI dataset from their respective authors.
+
+## Anatomy-Guided Adaptive Fusion Implementation
