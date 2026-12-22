@@ -43,11 +43,24 @@ Our proposed architecture with a Swin-B backbone achieves the following
 performance under 5-fold cross-validation:
 
 | F1 | Recall | Precision | Trainable Parameters (M) |
-|---:|---:|---:|
-| **75.81** | 88.29 |  88.29 | 11.49 |
+|---:|---:|---:|---:|
+| **75.81** | **88.29** |  67.64 | 11.49 |
 
 For comprehensive baseline comparisons, ablation studies and
 cross-dataset evaluation results, please refer to our paper.
 
 ## Anatomy-Guided Adaptive Fusion Implementation
 To reproduce the main result with the Swin-B backbone, run ```python main_anatomy_guided.py```
+
+## Citation
+If you find our work useful in your research, please consider citing our paper:)
+
+```bibtex
+@inproceedings{anatomyfp2027,
+  title     = {Anatomy-Guided Adaptive Fusion for Symptom-Level Facial Palsy Recognition},
+  author    = {Oo, Nicole Heng Yim and Lee, Min Hun},
+  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  year      = {2027}
+}
+```
+
