@@ -8,6 +8,7 @@ import torch
 # RNG
 # ======
 SEED = 42
+INITIALISATION_DIR = Path("/home/nicoleoo/palsy4/initialisation/standard_new_modules")
 
 # ======
 # Directories for dataset loading

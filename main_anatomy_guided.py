@@ -2,7 +2,6 @@ from utils.checkpoint_utils import save_fold_weights, load_fold_weights
 import torch
 import torch.nn as nn
 from torch.utils.data import DataLoader
-from pathlib import Path
 import os
 
 from utils.reproducibility_utils import seed_everything, make_loader_generator, reproduce_rng_state
@@ -77,7 +76,7 @@ def main():
         optimizer = None
         
         if not config.INFERENCE_ONLY:
-            initialisation_dir = Path("initialisation/standard_new_modules")
+            initialisation_dir = config.INITIALISATION_DIR
             reproduce_rng_state(initialisation_dir, fold_idx, train_loader, val_loader, test_loader, config.SEED, model=model, training_device=config.device)
             print(f"Restored fold {fold_idx} RNG state from {initialisation_dir}")
             optimizer = build_optimizer(model, config)
