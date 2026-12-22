@@ -49,8 +49,10 @@ performance under 5-fold cross-validation:
 For comprehensive baseline comparisons, ablation studies and
 cross-dataset evaluation results, please refer to our paper.
 
-## Anatomy-Guided Adaptive Fusion Implementation
-To reproduce the main result with the Swin-B backbone, run ```python main_anatomy_guided.py```
+### Training and Evaluation
+To reproduce the reported 5-fold cross-validation performance of our proposed architecture with the Swin-B backbone,
+
+Run ```python main_anatomy_guided.py```
 
 ## Citation
 If you find our work useful in your research, please consider citing our paper:)
