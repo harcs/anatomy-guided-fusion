@@ -1,4 +1,5 @@
 # WACV 2027: Anatomy-Guided Adaptive Fusion for Symptom-Level Facial Palsy Recognition
+
 ## Repository Overview
 This repository contains the official implementation of our WACV 2027 paper, **"Anatomy-Guided Adaptive Fusion for Symptom-Level Facial Palsy Recognition"**.
 
@@ -8,7 +9,7 @@ In this repository, we provide:
 - Training and evaluation scripts to reproduce the reported 5-fold cross-validation performance of our proposed model
 
 ## Our Contributions
-1. We formulated a symptom-level multi-label prediction task and benchmark
+1. We formulated a symptom-level facial palsy recognition task and constructed the corresponding benchmark
 2. Our approach explicitly encodes bilateral eye/mouth asymmetry, retrieves facial context, and adaptively fuses regional evidence
 3. We demonstrated improved symptom-level recognition compared to representative baselines
 
