@@ -2,9 +2,6 @@ import torch
 import torch.nn as nn
 from torchvision.models import Swin_B_Weights, swin_b
 from model.standard_model.palsy_model import PalsyModel
-from model.component_ablation_models.no_asym_model.palsy_model import PalsyModelNoAsymmetryCrossAttn
-from model.component_ablation_models.no_local_guided_model.palsy_model import PalsyModelNoCrossAttn
-from model.component_ablation_models.no_concept_vector_model.palsy_model import PalsyModelDirectConcatLogits
 
 def build_mlp_head(in_features, num_classes):
     return nn.Sequential(

@@ -91,7 +91,7 @@ def main():
         else:
             history = {
                 "epoch": [], "train_loss": [], "eval_loss": [],
-                "precision": [], "recall": [], "f1": [], "auroc": [], "auprc": [],
+                "precision": [], "recall": [], "f1": [],
             }
             best_validation_loss = float("inf")
             best_validation_epoch = None
@@ -115,7 +115,6 @@ def main():
                     f"Fold {fold_idx} | Epoch {epoch + 1}/{config.EPOCHS} | "
                     f"Validation Loss: {val_loss:.4f} | Precision: {val_precision:.4f} | "
                     f"Recall: {val_recall:.4f} | F1: {val_f1:.4f} | "
-                    f"AUROC: {val_auroc:.4f} | AUPRC: {val_auprc:.4f}"
                 )
 
                 history["epoch"].append(epoch + 1)
@@ -124,8 +123,6 @@ def main():
                 history["precision"].append(val_precision)
                 history["recall"].append(val_recall)
                 history["f1"].append(val_f1)
-                history["auroc"].append(val_auroc)
-                history["auprc"].append(val_auprc)
 
                 # ===
                 # Update if this checkpoint has the lowest validation loss
@@ -164,15 +161,13 @@ def main():
         )
         all_prediction_rows.extend(prediction_rows)
 
-        print(f"Fold {fold_idx} | Precision: {precision:.4f} | Recall: {recall:.4f} | F1: {f1:.4f} | AUROC: {test_auroc:.4f} | AUPRC: {test_auprc:.4f}")
+        print(f"Fold {fold_idx} | Precision: {precision:.4f} | Recall: {recall:.4f} | F1: {f1:.4f}")
         for class_name, metrics in zip(config.CLASS_NAMES, per_class_metrics):
             print(
                 f"Fold {fold_idx} | {class_name} | "
                 f"Precision: {metrics['precision']:.4f} | "
                 f"Recall: {metrics['recall']:.4f} | "
                 f"F1: {metrics['f1']:.4f} | "
-                f"AUROC: {metrics.get('auroc', float('nan')):.4f} | "
-                f"AUPRC: {metrics.get('auprc', float('nan')):.4f}"
             )
         if avg_concept_stream_weights is not None:
             fold_concept_stream_weights.append(avg_concept_stream_weights)

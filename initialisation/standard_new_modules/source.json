@@ -1,0 +1,36 @@
+{
+  "source": "/home/nicoleoo/backup/splitds_all_fold_images_final_binary_labels_v2.csv_model_swin_b_eyestream_only_False_mouthstream_only_False_lr_0.0001_bs_16_nfolds5_freeze_backbone_True_img_dir_imgs_cropped/2026-10-26 00:23:52/weights_anatomy_guided/swin_b/initialisation",
+  "excluded_prefix": "backbone.",
+  "folds": [
+    {
+      "fold": 0,
+      "file": "fold_0_standard_initial.pth",
+      "tensors": 62,
+      "bytes": 35004329
+    },
+    {
+      "fold": 1,
+      "file": "fold_1_standard_initial.pth",
+      "tensors": 62,
+      "bytes": 35004329
+    },
+    {
+      "fold": 2,
+      "file": "fold_2_standard_initial.pth",
+      "tensors": 62,
+      "bytes": 35004329
+    },
+    {
+      "fold": 3,
+      "file": "fold_3_standard_initial.pth",
+      "tensors": 62,
+      "bytes": 35004329
+    },
+    {
+      "fold": 4,
+      "file": "fold_4_standard_initial.pth",
+      "tensors": 62,
+      "bytes": 35004329
+    }
+  ]
+}

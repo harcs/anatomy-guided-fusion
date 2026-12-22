@@ -20,7 +20,7 @@ def save_validation_plot(history, fold_idx, evaluation_name, output_dir, model_n
     loss_axis.grid(alpha=0.3)
     loss_axis.legend()
 
-    for metric_name in ("precision", "recall", "f1", "auroc", "auprc"):
+    for metric_name in ("precision", "recall", "f1"):
         metric_axis.plot(epochs, history[metric_name], marker="o", label=metric_name.title())
     metric_axis.set(
         title=f"Fold {fold_idx} {evaluation_name.lower()} performance",
