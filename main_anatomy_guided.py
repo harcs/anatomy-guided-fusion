@@ -154,17 +154,11 @@ def main():
         # Compute metrics per-fold and save, then print
         # ===
         (precision, recall, f1, per_class_metrics, avg_concept_stream_weights, stream_names, prediction_rows) = test_anatomy_guided(model, test_loader, config.CLASS_NAMES, config.device, config.RUN_TIMESTAMP, config.MODEL, image_size, fold_idx)
-        defined_aurocs = [metrics["auroc"] for metrics in per_class_metrics if "auroc" in metrics and metrics["auroc"] == metrics["auroc"]]
-        test_auroc = (sum(defined_aurocs) / len(defined_aurocs) if defined_aurocs else float("nan"))
-        defined_auprcs = [metrics["auprc"] for metrics in per_class_metrics if "auprc" in metrics and metrics["auprc"] == metrics["auprc"]]
-        test_auprc = (sum(defined_auprcs) / len(defined_auprcs) if defined_auprcs else float("nan"))
         fold_results.append(
             {
                 "precision": precision,
                 "recall": recall,
                 "f1": f1,
-                "auroc": test_auroc,
-                "auprc": test_auprc,
                 "per_class_metrics": per_class_metrics,
             }
         )
