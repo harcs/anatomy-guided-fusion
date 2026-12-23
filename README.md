@@ -32,7 +32,7 @@ Our Anatomy-Guided Adaptive Fusion framework incorporates **three key anatomical
 
 **1. Bilateral Asymmetry Modelling:** Explicitly models differences between corresponding left and right facial regions to capture asymmetric manifestations of facial palsy.
 
-**2. Context-Aware Anatomical Modelling:** Enriches local eye and mouth representations by selectively retrieving relevant information from the broader facial context.
+**2. Local Region-Guided Attention:** Enriches local eye and mouth representations by selectively retrieving relevant information from the broader facial context.
 
 **3. Symptom-Specific Adaptive Fusion:** Learns to adaptively combine visual eye and mouth evidence per symptom for each image.
 
