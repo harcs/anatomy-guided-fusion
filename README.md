@@ -34,7 +34,7 @@ Our Anatomy-Guided Adaptive Fusion framework incorporates **three key anatomical
 
 **2. Context-Aware Anatomical Modelling:** Enriches local eye and mouth representations by selectively retrieving relevant information from the broader facial context.
 
-**3. Symptom-Specific Adaptive Fusion:** Learns to adaptively combine eye and mouth representations according to the anatomical evidence relevant to each symptom.
+**3. Symptom-Specific Adaptive Fusion:** Learns to adaptively combine visual eye and mouth evidence per symptom for each image.
 
 ![Anatomy-guided fusion architecture](images/main_diagram.png)
 
